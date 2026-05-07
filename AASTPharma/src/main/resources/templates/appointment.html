@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointment - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container small">
+    <h1>Book Appointment</h1>
+
+    <form method="post" action="/appointments/new">
+        <label>Date</label>
+        <input type="date" name="appointmentDate" required>
+
+        <label>Time</label>
+        <input type="time" name="appointmentTime" required>
+
+        <label>Reason</label>
+        <textarea name="reason" rows="4" required></textarea>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+    <p><a href="/home">Back to Home</a></p>
+</div>
+</body>
+</html>

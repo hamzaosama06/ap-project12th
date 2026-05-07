@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container">
+    <h1>Welcome, <span th:text="${user.fullName}">Student</span></h1>
+    <p class="muted">AASTPharma - University Pharmacy</p>
+
+    <div class="card-grid">
+        <a class="card" href="/orders/new">Order Medicine to Lecture Room</a>
+        <a class="card" href="/appointments/new">Book an Appointment</a>
+        <a class="card" href="/account/edit">Edit Account</a>
+        <a class="card danger" href="/logout">Logout</a>
+    </div>
+</div>
+</body>
+</html>

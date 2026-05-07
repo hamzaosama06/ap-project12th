@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointment Booked - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container small">
+    <h1>Appointment Confirmed</h1>
+    <p>Your appointment has been booked successfully.</p>
+    <p><strong>Date:</strong> <span th:text="${appointment.appointmentDate}"></span></p>
+    <p><strong>Time:</strong> <span th:text="${appointment.appointmentTime}"></span></p>
+    <p><strong>Reason:</strong> <span th:text="${appointment.reason}"></span></p>
+    <p><a href="/home">Back to Home</a></p>
+</div>
+</body>
+</html>

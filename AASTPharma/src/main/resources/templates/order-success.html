@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Placed - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container small">
+    <h1>Order Confirmed</h1>
+    <p>Your order has been placed successfully.</p>
+    <p><strong>Medicine:</strong> <span th:text="${order.medicine.name}"></span></p>
+    <p><strong>Quantity:</strong> <span th:text="${order.quantity}"></span></p>
+    <p><strong>Lecture Room:</strong> <span th:text="${order.lectureRoom}"></span></p>
+    <p><a href="/home">Back to Home</a></p>
+</div>
+</body>
+</html>

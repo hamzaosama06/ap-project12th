@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Medicine - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container small">
+    <h1>Order Medicine</h1>
+
+    <form method="post" action="/orders/new">
+        <label>Choose Medicine</label>
+        <select name="medicineId" required>
+            <option th:each="m : ${medicines}" th:value="${m.id}" th:text="${m.name + ' - ' + m.price + ' EGP'}"></option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" name="quantity" min="1" value="1" required>
+
+        <label>Lecture Room</label>
+        <input type="text" name="lectureRoom" placeholder="Example: B302" required>
+
+        <button type="submit">Place Order</button>
+    </form>
+    <p><a href="/home">Back to Home</a></p>
+</div>
+</body>
+</html>

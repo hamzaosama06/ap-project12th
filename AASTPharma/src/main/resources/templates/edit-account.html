@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Account - AASTPharma</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container small">
+    <h1>Edit Account</h1>
+    <p class="success" th:if="${success}" th:text="${success}"></p>
+
+    <form method="post" action="/account/edit">
+        <label>Full Name</label>
+        <input type="text" name="fullName" th:value="${user.fullName}" required>
+
+        <label>Student ID</label>
+        <input type="text" name="studentId" th:value="${user.studentId}" required>
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" th:value="${user.phone}" required>
+
+        <button type="submit">Save Changes</button>
+    </form>
+    <p><a href="/home">Back to Home</a></p>
+</div>
+</body>
+</html>
